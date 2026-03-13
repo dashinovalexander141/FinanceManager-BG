@@ -1,0 +1,16 @@
+{
+  "short_name": "Бюджет",
+  "name": "Бюджет PRO Мениджър",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2328a745%22 rx=%2220%22/><text y=%22.9em%22 x=%225%22 font-size=%2270%22>🧮</text></svg>",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#121212",
+  "background_color": "#121212"
+}

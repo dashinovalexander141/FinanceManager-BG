@@ -1,0 +1,204 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 { text-align: center; color: #333; margin-bottom: 1.5rem; }
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, #add-btn {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#add-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#add-btn:hover { background: #218838; }
+
+ul { list-style: none; padding: 0; margin-top: 20px; }
+
+li {
+    background: #f8f9fa;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #1e3c72;
+}
+
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.total-section {
+    margin-top: 20px;
+    border-top: 2px solid #eee;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.clear-btn {
+    background: #6c757d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.budget-section, .search-section {
+    margin-bottom: 15px;
+}
+
+#budget-limit, #search-input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    box-sizing: border-box; 
+}
+
+.warning { color: #f39c12 !important; } 
+.danger { color: #e74c3c !important; font-weight: bold; } 
+
+
+li {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.export-btn {
+    background: #17a2b8;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.export-btn:hover {
+    background: #138496;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 1rem;
+        margin: 10px;
+    }
+}
+.chart-container {
+    margin: 20px 0;
+    width: 100%;
+    max-height: 250px;
+}
+#chart-wrapper {
+    display: none;
+    margin: 20px 0;
+    width: 100%;
+    max-height: 250px;
+}
+:root {
+    --bg-body: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    --bg-container: white;
+    --text-color: #333;
+    --item-bg: #f9f9f9;
+}
+body.dark-theme {
+    --bg-body: #121212;
+    --bg-container: #1e1e1e;
+    --text-color: #ffffff;
+    --item-bg: #2d2d2d;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg-body);
+    display: flex; justify-content: center; min-height: 100vh; margin: 0; padding: 20px;
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+.container {
+    background: var(--bg-container);
+    padding: 2rem; border-radius: 15px; width: 100%; max-width: 450px;
+    transition: 0.3s;
+}
+
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+h1 { margin: 0; font-size: 22px; color: var(--text-color); }
+
+#dark-mode-toggle { width: auto; background: none; border: 1px solid #ddd; cursor: pointer; padding: 5px 10px; }
+
+input, select, button {
+    width: 100%; padding: 12px; margin-bottom: 10px; border-radius: 8px; border: 1px solid #ddd;
+    background: var(--bg-container); color: var(--text-color);
+}
+
+li {
+    background: var(--item-bg); padding: 12px; margin-bottom: 8px; border-radius: 8px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-left: 5px solid #1e3c72; color: var(--text-color);
+}
+
+.date-text { font-size: 11px; color: #888; display: block; }
+#chart-wrapper { display: none; margin-bottom: 20px; max-height: 200px; }
+.actions { display: flex; gap: 10px; }
+input, select, button {
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+}
+
+input[type="date"] {
+    min-height: 44px;
+}
+
+.input-section {
+    width: 100%;
+    padding: 0;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1e3c72">
+    <link rel="manifest" href="manifest.json">
+    <title>Бюджет PRO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧮</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💰 Бюджет PRO</h1>
+            <button id="dark-mode-toggle">🌙</button>
+        </div>
+        
+        <div class="budget-section">
+            <input type="number" id="budget-limit" placeholder="Твоят месечен бюджет">
+        </div>
+
+        <div id="chart-wrapper">
+            <canvas id="expenseChart"></canvas>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="item-name" placeholder="Какво купи?">
+            <input type="number" id="item-price" placeholder="Сума">
+            <input type="date" id="item-date">
+            <select id="item-category">
+                <option value="🛒">Храна</option>
+                <option value="🚗">Транспорт</option>
+                <option value="🏠">Наем/Сметки</option>
+                <option value="🎮">Забавление</option>
+                <option value="🎁">Друго</option>
+            </select>
+            <button id="add-btn">Добави</button>
+        </div>
+
+        <div class="search-section">
+            <input type="text" id="search-input" placeholder="Търси по име...">
+        </div>
+
+        <ul id="list-expense"></ul>
+
+        <div class="total-section">
+            <h3 id="total-text">Общо: <span id="total-amount">0.00</span> €</h3>
+            <div class="actions">
+                <button id="export-btn" class="export-btn">📥 Експорт</button>
+                <button id="clear-all" class="clear-btn">🗑️ Изчисти</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
